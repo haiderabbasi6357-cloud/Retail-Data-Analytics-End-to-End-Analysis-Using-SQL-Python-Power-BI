@@ -120,5 +120,4 @@ The project aims to answer important retail business questions:
 6. What opportunities exist to improve customer retention and revenue?
 
 
-│
-├── Power
+│├── Power
